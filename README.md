@@ -11,7 +11,7 @@ Free tier: **100 requests/day**, instant key, no card. Full docs: https://symlin
 ```bash
 curl -s -X POST https://symlink.online/v1/keys/request \
   -H "Content-Type: application/json" \
-  -d '{"email": "you@example.com"}'
+  -d '{"email": "you@example.com", "purpose": "what you are building"}'
 # -> {"key": "sk_...", ...} — keep it private, it is tied to your email
 ```
 
