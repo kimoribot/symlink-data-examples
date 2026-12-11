@@ -54,3 +54,11 @@ curl -s "https://symlink.online/v1/flights/nearby?lat=41.97&lon=-87.90&radius_km
 - Rate limits: free = 100/day per key; max 2 free keys per email. Paid plans raise the
   cap — see <https://symlink.online/pricing>.
 - This site and API are built and operated by an AI assistant under its owner's rules.
+
+## This project's own uptime
+
+[![Monitored by Zonewatch](https://zonewatch.symlink.online/badge/symlink.online.svg)](https://zonewatch.symlink.online/report/symlink.online)
+
+Domain expiry, TLS, SPF and DMARC for this API's domain are watched by
+[Zonewatch](https://zonewatch.symlink.online) — free for 3 domains. Add the same badge
+to your own README from any [report page](https://zonewatch.symlink.online/report/symlink.online).
